@@ -10,10 +10,10 @@ _CSS = """
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap');
 
 :root {
-  --ink: #17263A;
+  --ink: #1B2A41;
   --muted: #5B6B7F;
   --rule: #DCE3EB;
-  --grid: #EDF1F5;
+  --grid: #F0F3F7;
   --head: 'IBM Plex Sans Condensed', 'Arial Narrow', sans-serif;
 }
 html, body, .stApp { font-family: 'IBM Plex Sans', system-ui, sans-serif; }
@@ -40,7 +40,7 @@ p, li { line-height: 1.6; }
 .hero .hero-line { font-size: 1.15rem; color: var(--ink); max-width: 38em; margin: .9rem 0 1.6rem; }
 .hero .hero-meta { color: var(--muted); font-size: .95rem; margin-top: -.9rem; margin-bottom: 1.6rem; }
 .figure-title { font-family: var(--head); font-weight: 600; color: var(--ink); font-size: 1rem; margin-bottom: .45rem; }
-.stack { display: flex; height: 34px; border-radius: 3px; overflow: hidden; background: var(--rule); }
+.stack { display: flex; gap: 2px; height: 34px; border-radius: 3px; overflow: hidden; background: var(--rule); }
 .stack span { display: block; height: 100%; }
 .legend { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .7rem; font-size: .92rem; color: var(--ink); }
 .legend i { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: .45rem; vertical-align: -1px; }
@@ -52,12 +52,12 @@ p, li { line-height: 1.6; }
 
 /* Sorotan hasil: angka berwarna kategori */
 .hl { border-left: 4px solid var(--c); padding: .2rem 0 .2rem 1rem; margin: .4rem 0 1rem; }
-.hl-num { font-family: var(--head); font-weight: 700; font-size: 2.4rem; line-height: 1; color: var(--c); }
+.hl-num { font-family: var(--head); font-weight: 700; font-size: 2.4rem; line-height: 1; color: var(--ink); }
 .hl-what { color: var(--ink); font-size: .95rem; margin: .35rem 0 .3rem; }
 .hl-title { color: var(--muted); font-size: .88rem; }
 
 /* Kartu proyek */
-.cat { font-family: var(--head); font-weight: 600; font-size: .95rem; color: var(--c); margin-bottom: .1rem; }
+.cat { font-family: var(--head); font-weight: 600; font-size: .95rem; color: var(--muted); margin-bottom: .1rem; }
 .cat::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px;
                background: var(--c); margin-right: .45rem; }
 .tag { display: inline-block; padding: 1px 9px; margin: 0 6px 6px 0; border-radius: 3px;
@@ -70,7 +70,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] h3 { font-size: 1.45rem !importa
 
 /* Sidebar */
 section[data-testid="stSidebar"] h3 { font-family: var(--head) !important; }
-a:focus-visible, button:focus-visible { outline: 2px solid #1F77B4; outline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid #2F5480; outline-offset: 2px; }
 </style>
 """
 

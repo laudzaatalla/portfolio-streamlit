@@ -56,13 +56,13 @@ PROFILE = {
 # "link" boleh dikosongkan ("") bila belum ada notebook/repo di GitHub.
 CATEGORIES = ["NLP & Generative AI", "Computer Vision", "Machine Learning", "MLOps", "Data Analysis"]
 
-# Warna kategori mengikuti palet default matplotlib (tab10), palet yang dipakai di grafik notebook.
+# Warna kategori: satu keluarga biru navy, dari gelap ke terang.
 CATEGORY_COLORS = {
-    "NLP & Generative AI": "#1F77B4",
-    "Computer Vision": "#FF7F0E",
-    "Machine Learning": "#2CA02C",
-    "MLOps": "#9467BD",
-    "Data Analysis": "#D62728",
+    "NLP & Generative AI": "#1B2F4B",
+    "Computer Vision": "#2F5480",
+    "Machine Learning": "#4F7BAA",
+    "MLOps": "#7FA3C8",
+    "Data Analysis": "#AFC6DD",
 }
 
 # Proyek yang ditonjolkan di Home: (judul proyek, angka, keterangan angka).
