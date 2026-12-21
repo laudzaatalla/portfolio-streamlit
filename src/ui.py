@@ -10,10 +10,10 @@ _CSS = """
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap');
 
 :root {
-  --ink: #E6ECF3;
-  --muted: #A9B6C6;
-  --rule: #34486A;
-  --grid: #22334D;
+  --ink: #17263A;
+  --muted: #5B6B7F;
+  --rule: #C9D7E7;
+  --grid: #E3EBF5;
   --head: 'IBM Plex Sans Condensed', 'Arial Narrow', sans-serif;
 }
 html, body, .stApp { font-family: 'IBM Plex Sans', system-ui, sans-serif; }
@@ -27,7 +27,7 @@ p, li { line-height: 1.6; }
   padding: 2.2rem 2rem 1.8rem;
   border: 1px solid var(--rule);
   border-radius: 6px;
-  background-color: #1C2A40;
+  background-color: #F6F9FD;
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid) 1px, transparent 1px);
@@ -52,16 +52,14 @@ p, li { line-height: 1.6; }
 
 /* Sorotan hasil: angka berwarna kategori */
 .hl { border-left: 4px solid var(--c); padding: .2rem 0 .2rem 1rem; margin: .4rem 0 1rem; }
-.hl-num { font-family: var(--head); font-weight: 700; font-size: 2.4rem; line-height: 1; color: color-mix(in srgb, var(--c) 65%, white); }
+.hl-num { font-family: var(--head); font-weight: 700; font-size: 2.4rem; line-height: 1; color: var(--c); }
 .hl-what { color: var(--ink); font-size: .95rem; margin: .35rem 0 .3rem; }
 .hl-title { color: var(--muted); font-size: .88rem; }
 
 /* Kartu proyek */
-.cat { font-family: var(--head); font-weight: 600; font-size: .95rem; color: color-mix(in srgb, var(--c) 65%, white); margin-bottom: .1rem; }
+.cat { font-family: var(--head); font-weight: 600; font-size: .95rem; color: var(--c); margin-bottom: .1rem; }
 .cat::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px;
                background: var(--c); margin-right: .45rem; }
-/* Gambar grafik notebook berlatar putih: beri sudut agar rapi di latar navy */
-[data-testid="stImage"] img { border-radius: 4px; }
 .tag { display: inline-block; padding: 1px 9px; margin: 0 6px 6px 0; border-radius: 3px;
        border: 1px solid var(--rule); color: var(--muted); font-size: .8rem; }
 div[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 6px; }
@@ -72,7 +70,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] h3 { font-size: 1.45rem !importa
 
 /* Sidebar */
 section[data-testid="stSidebar"] h3 { font-family: var(--head) !important; }
-a:focus-visible, button:focus-visible { outline: 2px solid #4C9BE8; outline-offset: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid #1F77B4; outline-offset: 2px; }
 </style>
 """
 
@@ -99,7 +97,7 @@ def tags(items):
 
 
 def category_label(category: str):
-    color = CATEGORY_COLORS.get(category, "#A9B6C6")
+    color = CATEGORY_COLORS.get(category, "#5B6B7F")
     html(f"<div class='cat' style='--c:{color}'>{escape(category)}</div>")
 
 
