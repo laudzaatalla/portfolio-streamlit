@@ -19,7 +19,7 @@ html(f"""
 </div>
 """)
 
-st.markdown("## Hasil yang paling saya banggakan")
+st.header("Hasil yang paling saya banggakan", anchor=False)
 by_title = {p["title"]: p for p in PROJECTS}
 cols = st.columns(len(HIGHLIGHTS))
 for col, (title, number, what) in zip(cols, HIGHLIGHTS):
@@ -33,7 +33,7 @@ for col, (title, number, what) in zip(cols, HIGHLIGHTS):
         if proj.get("link"):
             st.link_button("Lihat notebook", proj["link"])
 
-st.markdown("## Isi portofolio")
+st.header("Isi portofolio", anchor=False)
 nav = st.columns(3)
 with nav[0]:
     st.page_link("pages/2_My_Projects.py", label="Semua proyek")

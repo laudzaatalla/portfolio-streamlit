@@ -6,7 +6,7 @@ from src.predict import load_metrics, load_train
 from src.ui import setup
 
 setup("Visualizations", ":material/bar_chart:")
-st.title("Visualisasi Data dan Model")
+st.title("Visualisasi Data dan Model", anchor=False)
 
 df, metrics = load_train(), load_metrics()
 tab_data, tab_model = st.tabs(["Dataset", "Performa Model"])

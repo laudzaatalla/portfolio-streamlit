@@ -65,6 +65,9 @@ p, li { line-height: 1.6; }
 div[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 6px; }
 div[data-testid="stVerticalBlockBorderWrapper"] h3 { font-size: 1.45rem !important; line-height: 1.2; padding-top: .2rem; }
 
+/* Sembunyikan ikon link (anchor) otomatis di samping judul */
+[data-testid="stHeaderActionElements"] { display: none !important; }
+
 /* Sidebar */
 section[data-testid="stSidebar"] h3 { font-family: var(--head) !important; }
 a:focus-visible, button:focus-visible { outline: 2px solid #1F77B4; outline-offset: 2px; }
