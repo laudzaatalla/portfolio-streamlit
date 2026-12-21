@@ -30,7 +30,7 @@ PROFILE = {
     ),
     "education": [
         ("Bootcamp Data Science & AI/Machine Learning", "Dibimbing", "2025 - sekarang"),
-        ("Magister Komputer (Teknik Informatika)", "BINUS University", "Lulus 9 September 2025"),
+        ("Magister Komputer (Teknik Informatika)", "BINUS University", "2022 - 2025"),
         ("S1 Computer Science", "BINUS University", "2017 - 2021"),
     ],
     "experience": [
