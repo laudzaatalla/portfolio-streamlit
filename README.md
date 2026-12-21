@@ -1,16 +1,19 @@
 # My Portfolio with Streamlit
 
-Portofolio interaktif: About Me, My Projects, Prediction (upload CSV + pipeline), dan Visualizations.
+Portofolio interaktif: About Me, My Projects, Prediction (upload CSV + pipeline), Visualizations,
+serta dua demo: prediksi churn pelanggan Telco dan tanya-jawab sejarah kemerdekaan (pencarian TF-IDF tanpa LLM).
 Model memakai dataset Kaggle *House Prices: Advanced Regression Techniques*.
 
 ## Struktur
 ```
 Home.py                 # Home (judul + deskripsi)
-pages/                  # 1_About_Me, 2_My_Projects, 3_Prediction, 4_Visualizations
+pages/                  # 1_About_Me ... 4_Visualizations, 5_Demo_Churn, 6_Demo_Tanya_Sejarah
 src/config.py           # profil, daftar proyek (PROJECTS, CATEGORIES), path  <- edit di sini
 src/preprocessing.py    # feature engineering + ColumnTransformer
 src/modeling.py         # definisi model (Ridge, Random Forest, Gradient Boosting)
 src/train.py            # latih model, simpan models/*.joblib + metrics.json
+src/churn.py            # demo churn: latih ulang dengan `python -m src.churn`
+src/sejarah.py          # demo tanya sejarah (data/sejarah_kb.json)
 src/predict.py, viz.py, ui.py
 data/  models/  assets/
 ```

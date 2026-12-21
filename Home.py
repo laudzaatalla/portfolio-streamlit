@@ -44,4 +44,11 @@ with nav[1]:
 with nav[2]:
     st.page_link("pages/4_Visualizations.py", label="Jelajahi data dan model")
     st.caption("Grafik interaktif dataset House Prices dan performa 3 model.")
+demo = st.columns(2)
+with demo[0]:
+    st.page_link("pages/5_Demo_Churn.py", label="Demo: prediksi churn pelanggan")
+    st.caption("Atur profil pelanggan dan lihat risiko churn beserta faktor penyebabnya.")
+with demo[1]:
+    st.page_link("pages/6_Demo_Tanya_Sejarah.py", label="Demo: tanya sejarah kemerdekaan")
+    st.caption("Ajukan pertanyaan dan dapatkan jawaban dari knowledge base beserta sumbernya.")
 st.page_link("pages/1_About_Me.py", label="Tentang saya: pendidikan, pengalaman, dan keahlian")
