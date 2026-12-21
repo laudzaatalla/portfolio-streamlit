@@ -1,32 +1,47 @@
-"""Halaman utama: My Portfolio with Streamlit."""
+"""Halaman utama portofolio."""
+from html import escape
+
 import streamlit as st
 
-from src.config import APP_TITLE, CATEGORIES, PROFILE, PROJECTS
-from src.ui import setup
+from src.config import CATEGORIES, CATEGORY_COLORS, HIGHLIGHTS, PROFILE, PROJECTS
+from src.ui import composition_chart, html, setup
 
 setup("Home", ":material/home:")
 
-st.title(APP_TITLE)
-st.subheader(f"{PROFILE['name']} · {PROFILE['headline']}")
+counts = {c: sum(p["category"] == c for p in PROJECTS) for c in CATEGORIES}
+html(f"""
+<div class="hero">
+  <div class="hero-name">{escape(PROFILE['name'])}</div>
+  <div class="hero-line">Saya membangun model machine learning dari data mentah sampai bisa dipakai:
+  analisis data, NLP dan LLM, computer vision, hingga deployment dan monitoring.</div>
+  <div class="hero-meta">{escape(PROFILE['headline'])}, {escape(PROFILE['location'])}</div>
+  {composition_chart(counts)}
+</div>
+""")
 
-st.markdown(
-    """
-Selamat datang! Aplikasi ini adalah portofolio interaktif saya yang dibangun dengan **Streamlit**.
-Gunakan menu di sidebar untuk berpindah halaman:
+st.markdown("## Hasil yang paling saya banggakan")
+by_title = {p["title"]: p for p in PROJECTS}
+cols = st.columns(len(HIGHLIGHTS))
+for col, (title, number, what) in zip(cols, HIGHLIGHTS):
+    proj = by_title[title]
+    color = CATEGORY_COLORS[proj["category"]]
+    with col:
+        html(f"""<div class="hl" style="--c:{color}">
+          <div class="hl-num">{escape(number)}</div>
+          <div class="hl-what">{escape(what)}</div>
+          <div class="hl-title">{escape(title)}</div></div>""")
+        if proj.get("link"):
+            st.link_button("Lihat notebook", proj["link"])
 
-- **About Me**: latar belakang pendidikan, pengalaman, dan keahlian saya.
-- **My Projects**: proyek Data Science, Machine Learning, NLP/GenAI, Computer Vision, dan MLOps yang pernah saya kerjakan.
-- **Prediction**: unggah file CSV rumah, jalankan pipeline, dan lihat prediksi harga dari model terlatih.
-- **Visualizations**: eksplorasi dataset dan bandingkan performa model secara interaktif.
-"""
-)
-
-c1, c2, c3 = st.columns(3)
-c1.metric("Proyek ditampilkan", len(PROJECTS))
-c2.metric("Bidang", len({p["category"] for p in PROJECTS}))
-c3.metric("Model demo terlatih", "3")
-
-st.markdown("**Bidang:** " + " · ".join(
-    f"{c} ({sum(p['category'] == c for p in PROJECTS)})" for c in CATEGORIES))
-
-st.info("Demo prediksi dan visualisasi memakai dataset **House Prices: Advanced Regression Techniques** dari Kaggle.")
+st.markdown("## Isi portofolio")
+nav = st.columns(3)
+with nav[0]:
+    st.page_link("pages/2_My_Projects.py", label="Semua proyek")
+    st.caption(f"{len(PROJECTS)} proyek dengan detail hasil dan link ke notebook.")
+with nav[1]:
+    st.page_link("pages/3_Prediction.py", label="Coba prediksi harga rumah")
+    st.caption("Unggah CSV dan jalankan model yang sudah dilatih.")
+with nav[2]:
+    st.page_link("pages/4_Visualizations.py", label="Jelajahi data dan model")
+    st.caption("Grafik interaktif dataset House Prices dan performa 3 model.")
+st.page_link("pages/1_About_Me.py", label="Tentang saya: pendidikan, pengalaman, dan keahlian")

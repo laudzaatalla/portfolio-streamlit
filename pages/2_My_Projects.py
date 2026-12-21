@@ -1,7 +1,7 @@
 import streamlit as st
 
 from src.config import ASSETS_DIR, CATEGORIES, PROJECTS
-from src.ui import setup, tags
+from src.ui import category_label, setup, tags
 
 setup("My Projects", ":material/folder_open:")
 st.title("My Projects")
@@ -24,8 +24,8 @@ def render(projects, key_prefix):
                 img = ASSETS_DIR / proj["image"] if proj.get("image") else None
                 if img and img.exists():
                     st.image(str(img), width="stretch")
+                category_label(proj["category"])
                 st.subheader(proj["title"])
-                st.caption(proj["category"])
                 st.write(proj["description"])
                 tags(proj["tags"])
                 if proj.get("link"):
