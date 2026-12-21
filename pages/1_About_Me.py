@@ -4,7 +4,7 @@ from src.config import PROFILE
 from src.ui import setup
 
 setup("About Me", ":material/person:")
-st.title("About Me")
+st.title("About Me", anchor=False)
 
 left, right = st.columns([2, 1])
 with left:

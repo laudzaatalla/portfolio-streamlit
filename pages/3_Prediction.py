@@ -6,7 +6,7 @@ from src.predict import clean_input, load_metrics, run_pipeline, validate
 from src.ui import setup
 
 setup("Prediction", ":material/query_stats:")
-st.title("House Price Prediction")
+st.title("House Price Prediction", anchor=False)
 st.write("Unggah file CSV berisi data rumah (format sama seperti `test.csv` Kaggle), pilih model, "
          "lalu tekan tombol untuk menjalankan pipeline prediksi.")
 
@@ -54,7 +54,7 @@ if df is not None:
 
 if "result" in st.session_state:
     res = st.session_state["result"]
-    st.subheader(f"Hasil prediksi ({st.session_state['result_model']})")
+    st.subheader(f"Hasil prediksi ({st.session_state['result_model']})", anchor=False)
     c1, c2, c3 = st.columns(3)
     c1.metric("Jumlah rumah", f"{len(res):,}")
     c2.metric("Rata-rata prediksi", f"${res['PredictedSalePrice'].mean():,.0f}")

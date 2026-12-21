@@ -4,7 +4,7 @@ from src.config import ASSETS_DIR, CATEGORIES, PROJECTS
 from src.ui import category_label, setup, tags
 
 setup("My Projects", ":material/folder_open:")
-st.title("My Projects")
+st.title("My Projects", anchor=False)
 st.write("Proyek Data Science dan Machine Learning yang saya kerjakan selama bootcamp Dibimbing, "
          "dikelompokkan per bidang. Klik tombol pada tiap kartu untuk melihat detail dan hasilnya.")
 
@@ -25,7 +25,7 @@ def render(projects, key_prefix):
                 if img and img.exists():
                     st.image(str(img), width="stretch")
                 category_label(proj["category"])
-                st.subheader(proj["title"])
+                st.subheader(proj["title"], anchor=False)
                 st.write(proj["description"])
                 tags(proj["tags"])
                 if proj.get("link"):
