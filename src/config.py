@@ -53,10 +53,8 @@ PROFILE = {
 }
 
 # Gambar proyek ada di assets/. Setiap proyek punya "category" untuk tab di halaman My Projects.
-# "link" boleh dikosongkan ("") bila notebook belum diunggah ke GitHub.
+# "link" boleh dikosongkan ("") bila belum ada notebook/repo di GitHub.
 CATEGORIES = ["NLP & Generative AI", "Computer Vision", "Machine Learning", "MLOps", "Data Analysis"]
-
-ML_REPO = "https://github.com/laudzaatalla/ML-Project/blob/main"
 
 PROJECTS = [
     # ---------------- NLP & Generative AI ----------------
@@ -87,7 +85,7 @@ PROJECTS = [
                    "utama ada di retrieval, bukan di generation. Faithfulness tinggi ternyata menipu: "
                    "7 dari 20 jawaban adalah penolakan jujur yang menjatuhkan answer relevancy (0,421). "
                    "Notebook juga mengukur noise juri LLM dan menyusun rencana perbaikan berurutan prioritas.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/RAG%20Evaluation%20with%20RAGAS/RAG_Evaluation_with_RAGAS.ipynb",
         "tags": ["RAG", "RAGAS", "LLM Evaluation", "FAISS"],
     },
     {
@@ -103,7 +101,7 @@ PROJECTS = [
                    "(0/2). Akurasi total 8/12, atau 9/12 setelah koreksi kasus spasi khusus U+202F yang "
                    "membuat pencocokan kata kunci gagal. Rekomendasi: hybrid search, re-ranker, dan "
                    "evaluasi di level chunk.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/Chatbot%20RAG%20Sejarah%20Kemerdekaan/RAG_Chatbot_Sejarah_Kemerdekaan.ipynb",
         "tags": ["RAG", "LangChain", "Chatbot"],
     },
     {
@@ -117,7 +115,7 @@ PROJECTS = [
                    "V2 menaikkan pass rate dari 83,3% ke 91,7%, ketahanan prompt injection dari 50% ke "
                    "100%, akurasi eskalasi ke manusia dari 80% ke 100%, dan skor tertimbang dari 84,1 "
                    "ke 98,6. V2 dipilih untuk produksi, lengkap dengan changelog dan rencana perbaikan.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/Production-Ready%20Prompt%20Engineering/Production_Ready_Prompt_Engineering.ipynb",
         "tags": ["Prompt Engineering", "LLM", "Structured Output", "A/B Testing"],
     },
     {
@@ -132,7 +130,7 @@ PROJECTS = [
                    "(172,8 menjadi 96,3 ms per sampel di CPU) dengan penurunan F1 hanya 0,005. "
                    "Analisis error menunjukkan 95,5% kesalahan berasal dari review yang terpotong "
                    "di 128 token.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/Edge%20AI%20LoRA%20DistilBERT%20ONNX/edge_ai_lora_distilbert_imdb.ipynb",
         "tags": ["LoRA", "DistilBERT", "ONNX", "Quantization"],
     },
     {
@@ -146,7 +144,7 @@ PROJECTS = [
                    "(disgust F1 0,39, fear 0,56) dan anger sering lolos sebagai neutral (22,8%), "
                    "sehingga direkomendasikan review manual untuk prediksi neutral dengan confidence "
                    "rendah serta penambahan data untuk kelas minoritas.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/Emotion%20Analysis%20Transformers/emotion_analysis_transformers.ipynb",
         "tags": ["NLP", "Transformers", "DistilBERT", "Classification"],
     },
     {
@@ -160,7 +158,7 @@ PROJECTS = [
                    "0,441 setelah teknik windowing. Analisis error menemukan kesalahan pada nama "
                    "institusi yang memuat nama orang (mis. Stadion Gelora Bung Karno terbaca PER). "
                    "Notebook juga membahas evaluasi bias per topik serta privasi dan etika data.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/NER%20Bahasa%20Indonesia/Mini_Project_NER_Indonesia.ipynb",
         "tags": ["NLP", "NER", "mBERT", "Bahasa Indonesia"],
     },
     # ---------------- Computer Vision ----------------
@@ -175,7 +173,7 @@ PROJECTS = [
                    "mAP@0.5:0.95 0,566 di test, recall naik dari 0,735 (YOLOv8n) ke 0,825. Sumber error "
                    "terbesar adalah class imbalance (avatar:object 6,3:1) dan objek kecil (miss rate 27% "
                    "vs 7% untuk objek besar). Model diekspor ke ONNX dan diuji dengan onnxruntime.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/YOLOv8%20Object%20Detection%20Apex%20Legends/yolov8_apex_object_detection.ipynb",
         "tags": ["Computer Vision", "YOLOv8", "Object Detection", "ONNX"],
     },
     # ---------------- Machine Learning ----------------
@@ -219,7 +217,7 @@ PROJECTS = [
                    "0,3 MB. Uji bootstrap dipakai untuk mengecek apakah keunggulan hybrid atas CF "
                    "berarti, dan simulasi cold-start menunjukkan NDCG naik dari 0,144 (1 buku di profil) "
                    "ke 0,246 (10 buku). Rekomendasi: onboarding 'pilih 3-5 buku favorit' dan A/B test online.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/Hybrid%20Recommender%20Goodbooks/Mini_Project_Hybrid_Recommender_Goodbooks.ipynb",
         "tags": ["Recommender System", "Content-Based", "Collaborative Filtering"],
     },
     {
@@ -247,7 +245,7 @@ PROJECTS = [
                    "Ridge (RMSE test 19.492 USD, R² 0,928) didaftarkan ke Model Registry. API FastAPI "
                    "dengan validasi Pydantic, log JSON terstruktur, metrik Prometheus, dan dashboard "
                    "Grafana. Semua layanan berjalan dengan docker-compose dan diuji dengan pytest.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/Assignment-Day-47-Python-Powered-MLOps",
         "tags": ["MLOps", "MLflow", "FastAPI", "Docker", "Prometheus"],
     },
     {
@@ -261,7 +259,7 @@ PROJECTS = [
                    "penyebab utamanya pergeseran konsep (permintaan 2012 lebih tinggi). Simulasi retraining "
                    "menurunkan rata-rata MAE dari 91,8 ke 43,2. Rekomendasi: jadikan alert performa sebagai "
                    "pemicu retraining dan pakai referensi yang sadar musim.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/Model%20Monitoring%20Evidently/Model_Monitoring_Evidently.ipynb",
         "tags": ["MLOps", "Evidently", "Data Drift", "Monitoring"],
     },
     # ---------------- Data Analysis ----------------
@@ -276,7 +274,7 @@ PROJECTS = [
                    "fiber optic, dan pembayaran electronic check. Tenure berkorelasi negatif dengan churn "
                    "(r = -0,35), dan alasan churn terbanyak adalah tawaran kompetitor serta kualitas "
                    "layanan, bukan semata harga.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/EDA%20Telco%20Customer%20Churn/EDA_Data_Visualization_Telco_Churn.ipynb",
         "tags": ["EDA", "Data Visualization", "Storytelling"],
     },
     {
@@ -290,7 +288,7 @@ PROJECTS = [
                    "Pelanggan tanpa anak kecil rata-rata membelanjakan 452 untuk wine vs 103 untuk yang "
                    "punya anak kecil (p < 0,001). Implikasinya: status anak bisa menjadi variabel "
                    "segmentasi kampanye, dengan catatan ini asosiasi, bukan sebab-akibat.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/Hypothesis%20Testing%20Customer%20Personality/marketing_campaign_hypothesis_testing.ipynb",
         "tags": ["Statistics", "Hypothesis Testing"],
     },
     {
@@ -303,7 +301,7 @@ PROJECTS = [
                    "label, mean, dan one-hot encoding (Telco), merge, append, filtering, groupby, pivot "
                    "table, dan crosstab pada data penjualan supermarket, serta Standard dan Min-Max "
                    "scaling. Split data dilakukan sebelum transformasi untuk mencegah kebocoran data.",
-        "link": "",
+        "link": "https://github.com/laudzaatalla/ML-Project/blob/main/Data%20Preparation%20Mini%20Project/Data_Preparation_Mini_Project.ipynb",
         "tags": ["Data Cleaning", "Pandas", "Feature Engineering"],
     },
 ]
