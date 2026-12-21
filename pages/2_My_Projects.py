@@ -29,7 +29,7 @@ def render(projects, key_prefix):
                 st.write(proj["description"])
                 tags(proj["tags"])
                 if proj.get("link"):
-                    st.link_button("Buka notebook", proj["link"])
+                    st.link_button("Buka di GitHub", proj["link"])
                 open_key = f"open_{key_prefix}_{proj['title']}"
 
                 def _toggle(k=open_key):
