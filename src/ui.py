@@ -12,8 +12,8 @@ _CSS = """
 :root {
   --ink: #17263A;
   --muted: #5B6B7F;
-  --rule: #DCE3EB;
-  --grid: #EDF1F5;
+  --rule: #C9D7E7;
+  --grid: #E3EBF5;
   --head: 'IBM Plex Sans Condensed', 'Arial Narrow', sans-serif;
 }
 html, body, .stApp { font-family: 'IBM Plex Sans', system-ui, sans-serif; }
@@ -27,7 +27,7 @@ p, li { line-height: 1.6; }
   padding: 2.2rem 2rem 1.8rem;
   border: 1px solid var(--rule);
   border-radius: 6px;
-  background-color: #fff;
+  background-color: #F6F9FD;
   background-image:
     linear-gradient(var(--grid) 1px, transparent 1px),
     linear-gradient(90deg, var(--grid) 1px, transparent 1px);
