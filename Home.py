@@ -19,7 +19,7 @@ html(f"""
 </div>
 """)
 
-st.header("Hasil yang paling saya banggakan", anchor=False)
+st.header("Sorotan proyek", anchor=False)
 by_title = {p["title"]: p for p in PROJECTS}
 cols = st.columns(len(HIGHLIGHTS))
 for col, (title, number, what) in zip(cols, HIGHLIGHTS):
