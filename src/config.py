@@ -56,6 +56,24 @@ PROFILE = {
 # "link" boleh dikosongkan ("") bila belum ada notebook/repo di GitHub.
 CATEGORIES = ["NLP & Generative AI", "Computer Vision", "Machine Learning", "MLOps", "Data Analysis"]
 
+# Warna kategori mengikuti palet default matplotlib (tab10), palet yang dipakai di grafik notebook.
+CATEGORY_COLORS = {
+    "NLP & Generative AI": "#1F77B4",
+    "Computer Vision": "#FF7F0E",
+    "Machine Learning": "#2CA02C",
+    "MLOps": "#9467BD",
+    "Data Analysis": "#D62728",
+}
+
+# Proyek yang ditonjolkan di Home: (judul proyek, angka, keterangan angka).
+HIGHLIGHTS = [
+    ("Efficient Fine-Tuning untuk Edge AI (LoRA + ONNX INT8)", "4x",
+     "lebih kecil setelah kuantisasi INT8, F1 hanya turun 0,005"),
+    ("Custom Object Detection YOLOv8: Apex Legends", "0,878", "mAP@0.5 di data test dengan YOLOv8s"),
+    ("Production-Ready Prompt Engineering", "100%",
+     "ketahanan prompt injection pada prompt V2, naik dari 50%"),
+]
+
 PROJECTS = [
     # ---------------- NLP & Generative AI ----------------
     {
